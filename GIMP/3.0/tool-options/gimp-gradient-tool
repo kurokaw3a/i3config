@@ -1,0 +1,13 @@
+# GIMP gimp-gradient-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\273\273\273\377" 0))
+(background
+    (color "HSVA float" 16 "\0\0\0\0\0\0\0\0\0\0\200\77\0\0\200\77" 0))
+(gradient "FG to Transparent (Hard Edge)")
+(brush-size 51)
+(brush-hardness 0.5)
+(gradient-reverse yes)
+(gradient-blend-color-space cie-lab)
+
+# end of gimp-gradient-tool options

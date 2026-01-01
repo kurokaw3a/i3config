@@ -1,0 +1,54 @@
+@theme "/home/grandmagus/.cache/wal/colors-rofi-dark.rasi"
+configuration {
+	show-icons: true;
+}
+
+window {
+	width: 35%;
+	border: 1px;
+	border-color: white;
+	transparency: "real";
+	orientation: vertical;
+}
+element {
+	padding:5 0;
+}
+
+element-icon {
+	background-color: inherit;
+	size: 20px;
+	padding: 0 6 0 0;
+}
+
+element-text {
+	background-color: inherit;
+	text-color: inherit;
+}
+
+listview {
+	padding: 5 0;
+	border: 0;
+}
+
+inputbar {
+	padding: 5 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

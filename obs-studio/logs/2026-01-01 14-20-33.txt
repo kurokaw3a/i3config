@@ -1,0 +1,445 @@
+14:20:33.051: Using EGL/X11
+14:20:33.051: CPU Name: Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+14:20:33.051: CPU Speed: 3400.044MHz
+14:20:33.051: Physical Cores: 2, Logical Cores: 4
+14:20:33.051: Physical Memory: 19838MB Total, 5869MB Free
+14:20:33.051: Kernel Version: Linux 6.12.63-1-lts
+14:20:33.051: Distribution: "Arch Linux" Unknown
+14:20:33.051: Desktop Environment: i3 (i3)
+14:20:33.051: Session Type: x11
+14:20:33.051: Window System: X11.0, Vendor: The X.Org Foundation, Version: 1.21.1
+14:20:33.052: Current Date/Time: 2026-01-01, 02:20:33 PM
+14:20:33.052: Browser Hardware Acceleration: true
+14:20:33.052: Qt Version: 6.10.1 (runtime), 6.10.1 (compiled)
+14:20:33.052: Portable mode: false
+14:20:33.086: OBS 32.0.2 (linux)
+14:20:33.086: ---------------------------------
+14:20:33.086: ---------------------------------
+14:20:33.086: audio settings reset:
+14:20:33.086: 	samples per sec: 48000
+14:20:33.086: 	speakers:        2
+14:20:33.086: 	max buffering:   960 milliseconds
+14:20:33.086: 	buffering type:  dynamically increasing
+14:20:33.088: ---------------------------------
+14:20:33.088: Initializing OpenGL...
+14:20:33.168: Loading up OpenGL on adapter Intel Mesa Intel(R) UHD Graphics (CML GT2)
+14:20:33.168: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 25.3.2-arch1.1, shading language 4.60
+14:20:33.286: ---------------------------------
+14:20:33.286: video settings reset:
+14:20:33.286: 	base resolution:   1920x1080
+14:20:33.286: 	output resolution: 1280x720
+14:20:33.286: 	downscale filter:  Bicubic
+14:20:33.286: 	fps:               30/1
+14:20:33.286: 	format:            NV12
+14:20:33.286: 	YUV mode:          Rec. 709/Partial
+14:20:33.287: NV12 texture support enabled
+14:20:33.287: P010 texture support not available
+14:20:33.292: Audio monitoring device:
+14:20:33.292: 	name: Default
+14:20:33.292: 	id: default
+14:20:33.294: ---------------------------------
+14:20:33.295: Failed to load 'en-US' text for module: 'decklink-captions.so'
+14:20:33.296: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+14:20:33.297: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+14:20:33.297: Failed to initialize module 'decklink.so'
+14:20:33.400: [pipewire] No capture sources available
+14:20:33.406: v4l2loopback not installed, virtual camera not registered
+14:20:33.425: VAAPI: API version 1.22
+14:20:33.425: FFmpeg VAAPI H264 encoding supported
+14:20:33.425: FFmpeg VAAPI AV1 encoding not supported
+14:20:33.426: FFmpeg VAAPI HEVC encoding supported
+14:20:33.429: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+14:20:33.429: 
+14:20:33.429: NVENC not supported
+14:20:33.429: Failed to initialize module 'obs-nvenc.so'
+14:20:33.449: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.3 | RPC Version: 1)
+14:20:33.449: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.10.1 | Qt version (run-time): 6.10.1
+14:20:33.449: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+14:20:33.449: [obs-websocket] [Config::Load] Existing configuration not found, using defaults.
+14:20:33.449: [obs-websocket] [Config::Load] (FirstLoad) Generating new server password.
+14:20:33.454: [obs-websocket] [obs_module_load] Module loaded.
+14:20:33.457: ---------------------------------
+14:20:33.457:   Loaded Modules:
+14:20:33.457:     text-freetype2.so
+14:20:33.457:     rtmp-services.so
+14:20:33.457:     obs-x264.so
+14:20:33.457:     obs-websocket.so
+14:20:33.457:     obs-webrtc.so
+14:20:33.457:     obs-vst.so
+14:20:33.457:     obs-transitions.so
+14:20:33.457:     obs-qsv11.so
+14:20:33.457:     obs-outputs.so
+14:20:33.457:     obs-libfdk.so
+14:20:33.457:     obs-filters.so
+14:20:33.457:     obs-ffmpeg.so
+14:20:33.457:     linux-v4l2.so
+14:20:33.457:     linux-pulseaudio.so
+14:20:33.457:     linux-pipewire.so
+14:20:33.457:     linux-jack.so
+14:20:33.457:     linux-capture.so
+14:20:33.457:     linux-alsa.so
+14:20:33.457:     image-source.so
+14:20:33.457:     frontend-tools.so
+14:20:33.457:     decklink-output-ui.so
+14:20:33.457:     decklink-captions.so
+14:20:33.457: ---------------------------------
+14:20:33.457: ---------------------------------
+14:20:33.457: Available Encoders:
+14:20:33.457:   Video Encoders:
+14:20:33.457: 	- ffmpeg_svt_av1 (SVT-AV1)
+14:20:33.457: 	- ffmpeg_aom_av1 (AOM AV1)
+14:20:33.457: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+14:20:33.457: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+14:20:33.457: 	- obs_qsv11_v2 (QuickSync H.264)
+14:20:33.457: 	- obs_qsv11_hevc (QuickSync HEVC)
+14:20:33.457: 	- obs_x264 (x264)
+14:20:33.457:   Audio Encoders:
+14:20:33.457: 	- ffmpeg_aac (FFmpeg AAC)
+14:20:33.457: 	- ffmpeg_opus (FFmpeg Opus)
+14:20:33.457: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+14:20:33.457: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+14:20:33.457: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+14:20:33.457: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+14:20:33.457: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+14:20:33.457: 	- libfdk_aac (libfdk AAC)
+14:20:33.457: ==== Startup complete ===============================================
+14:20:33.461: No scene file found, creating default scene
+14:20:33.514: Failed to register with host portal QDBusError("org.freedesktop.DBus.Error.ServiceUnknown", "The name is not activatable")
+14:20:33.514: All scene data cleared
+14:20:33.514: ------------------------------------------------
+14:20:33.529: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.9) 15.0.0'
+14:20:33.529: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+14:20:33.529: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor' (default)
+14:20:33.530: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.9) 15.0.0'
+14:20:33.531: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+14:20:33.531: pulse-input: Started recording from 'alsa_input.pci-0000_00_1f.3.analog-stereo' (default)
+14:20:33.533: Switched to scene 'Scene'
+14:20:33.533: Created scene collection 'Untitled' (clean, Untitled.json)
+14:20:33.533: ------------------------------------------------
+14:20:33.535: Device for 'Audio Output Capture' source is also used for audio monitoring:
+14:20:33.535: Deduplication logic is being applied to all monitored sources.
+14:20:33.535: 
+14:20:34.175: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+14:20:34.175: 
+14:20:34.651: [rtmp-services plugin] Successfully updated file 'services.json' (version 281)
+14:20:34.651: [rtmp-services plugin] Successfully updated package (version 281)
+14:20:49.123: 
+14:20:49.123: ==== Auto-config wizard testing commencing ======
+
+14:20:54.705: QFormLayout::takeAt: Invalid index 0
+14:20:56.493: ---------------------------------
+14:20:56.493: video settings reset:
+14:20:56.493: 	base resolution:   1920x1080
+14:20:56.493: 	output resolution: 852x480
+14:20:56.493: 	downscale filter:  Bicubic
+14:20:56.493: 	fps:               60/1
+14:20:56.493: 	format:            NV12
+14:20:56.493: 	YUV mode:          Rec. 709/Partial
+14:20:56.493: NV12 texture support enabled
+14:20:56.493: P010 texture support not available
+14:20:56.503: 
+14:20:56.503: ==== Auto-config wizard testing stopping ========
+
+14:20:58.329: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:20:58.330: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:21:22.783: ---------------------------------
+14:21:22.784: video settings reset:
+14:21:22.784: 	base resolution:   1920x1080
+14:21:22.784: 	output resolution: 1920x1080
+14:21:22.784: 	downscale filter:  Bicubic
+14:21:22.784: 	fps:               60/1
+14:21:22.784: 	format:            NV12
+14:21:22.784: 	YUV mode:          Rec. 709/Partial
+14:21:22.784: NV12 texture support enabled
+14:21:22.784: P010 texture support not available
+14:21:22.802: Settings changed (outputs, video)
+14:21:22.802: ------------------------------------------------
+14:21:22.815: Device for 'Audio Output Capture' source is also used for audio monitoring:
+14:21:22.815: Deduplication logic is being applied to all monitored sources.
+14:21:22.815: 
+14:21:24.106: Attempted to add Scene without specifying a canvas! Using default canvas instead.
+14:21:24.109: Switched to Preview/Program mode
+14:21:24.110: ------------------------------------------------
+14:21:24.936: Switched to scene 'Scene'
+14:21:24.941: Switched to regular Preview mode
+14:21:24.941: ------------------------------------------------
+14:21:26.178: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:21:26.178: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:21:43.080: User added source 'Display Capture (XSHM)' (xshm_input_v2) to scene 'Scene'
+14:21:44.906: xshm-input: Geometry 1920x1080 @ 0,0
+14:21:53.796: >>> new qsv encoder
+14:21:53.796: [qsv encoder: 'simple_video_recording'] settings:
+14:21:53.796: 	codec:          H.264
+14:21:53.796: 	rate_control:   ICQ
+14:21:53.796: 	ICQ Quality:    23
+14:21:53.797: 	target_usage:   TU4
+14:21:53.797: 	profile:        high
+14:21:53.797: 	keyint:         0
+14:21:53.797: 	latency:        normal
+14:21:53.797: 	b-frames:       3
+14:21:53.797: 	fps_num:        60
+14:21:53.797: 	fps_den:        1
+14:21:53.797: 	width:          1920
+14:21:53.797: 	height:         1080
+14:21:53.797: [qsv encoder: 'simple_video_recording'] debug info:
+14:21:53.810: Failed to initialize MFX
+14:21:53.810: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:21:53.810: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:21:53.810: 	major:          1
+14:21:53.810: 	minor:          0
+14:22:01.830: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:22:01.831: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:22:09.659: >>> new qsv encoder
+14:22:09.659: [qsv encoder: 'simple_video_recording'] settings:
+14:22:09.659: 	codec:          H.264
+14:22:09.659: 	rate_control:   ICQ
+14:22:09.659: 	ICQ Quality:    23
+14:22:09.659: 	target_usage:   TU4
+14:22:09.659: 	profile:        high
+14:22:09.659: 	keyint:         0
+14:22:09.659: 	latency:        normal
+14:22:09.659: 	b-frames:       3
+14:22:09.659: 	fps_num:        60
+14:22:09.659: 	fps_den:        1
+14:22:09.659: 	width:          1920
+14:22:09.659: 	height:         1080
+14:22:09.659: [qsv encoder: 'simple_video_recording'] debug info:
+14:22:09.672: Failed to initialize MFX
+14:22:09.672: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:22:09.672: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:22:09.672: 	major:          1
+14:22:09.672: 	minor:          0
+14:22:12.914: >>> new qsv encoder
+14:22:12.914: [qsv encoder: 'simple_video_recording'] settings:
+14:22:12.914: 	codec:          H.264
+14:22:12.914: 	rate_control:   ICQ
+14:22:12.914: 	ICQ Quality:    23
+14:22:12.914: 	target_usage:   TU4
+14:22:12.914: 	profile:        high
+14:22:12.914: 	keyint:         0
+14:22:12.914: 	latency:        normal
+14:22:12.914: 	b-frames:       3
+14:22:12.914: 	fps_num:        60
+14:22:12.914: 	fps_den:        1
+14:22:12.914: 	width:          1920
+14:22:12.914: 	height:         1080
+14:22:12.914: [qsv encoder: 'simple_video_recording'] debug info:
+14:22:12.932: Failed to initialize MFX
+14:22:12.932: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:22:12.932: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:22:12.932: 	major:          1
+14:22:12.932: 	minor:          0
+14:22:20.556: User Removed source 'Display Capture (XSHM)' (xshm_input_v2) from scene 'Scene'
+14:22:29.940: User added source 'Display Capture (XSHM)' (xshm_input_v2) to scene 'Scene'
+14:22:31.554: xshm-input: Geometry 1920x1080 @ 0,0
+14:22:34.086: >>> new qsv encoder
+14:22:34.086: [qsv encoder: 'simple_video_recording'] settings:
+14:22:34.086: 	codec:          H.264
+14:22:34.086: 	rate_control:   ICQ
+14:22:34.086: 	ICQ Quality:    23
+14:22:34.086: 	target_usage:   TU4
+14:22:34.086: 	profile:        high
+14:22:34.086: 	keyint:         0
+14:22:34.086: 	latency:        normal
+14:22:34.086: 	b-frames:       3
+14:22:34.086: 	fps_num:        60
+14:22:34.086: 	fps_den:        1
+14:22:34.086: 	width:          1920
+14:22:34.086: 	height:         1080
+14:22:34.086: [qsv encoder: 'simple_video_recording'] debug info:
+14:22:34.104: Failed to initialize MFX
+14:22:34.104: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:22:34.104: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:22:34.104: 	major:          1
+14:22:34.104: 	minor:          0
+14:22:38.455: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:22:38.456: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:23:09.460: Settings changed (outputs)
+14:23:09.461: ------------------------------------------------
+14:23:10.609: >>> new qsv encoder
+14:23:10.609: [qsv encoder: 'simple_video_recording'] settings:
+14:23:10.609: 	codec:          H.264
+14:23:10.609: 	rate_control:   ICQ
+14:23:10.609: 	ICQ Quality:    23
+14:23:10.609: 	target_usage:   TU4
+14:23:10.609: 	profile:        high
+14:23:10.609: 	keyint:         0
+14:23:10.609: 	latency:        normal
+14:23:10.609: 	b-frames:       3
+14:23:10.609: 	fps_num:        60
+14:23:10.609: 	fps_den:        1
+14:23:10.609: 	width:          1920
+14:23:10.609: 	height:         1080
+14:23:10.609: [qsv encoder: 'simple_video_recording'] debug info:
+14:23:10.627: Failed to initialize MFX
+14:23:10.627: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:23:10.627: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:23:10.627: 	major:          1
+14:23:10.627: 	minor:          0
+14:23:13.156: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:23:13.157: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:23:20.651: Settings changed (outputs)
+14:23:20.651: ------------------------------------------------
+14:23:23.324: >>> new qsv encoder
+14:23:23.324: [qsv encoder: 'simple_video_recording'] settings:
+14:23:23.324: 	codec:          H.264
+14:23:23.324: 	rate_control:   ICQ
+14:23:23.324: 	ICQ Quality:    23
+14:23:23.325: 	target_usage:   TU4
+14:23:23.325: 	profile:        high
+14:23:23.325: 	keyint:         0
+14:23:23.325: 	latency:        normal
+14:23:23.325: 	b-frames:       3
+14:23:23.325: 	fps_num:        60
+14:23:23.325: 	fps_den:        1
+14:23:23.325: 	width:          1920
+14:23:23.325: 	height:         1080
+14:23:23.325: [qsv encoder: 'simple_video_recording'] debug info:
+14:23:23.345: Failed to initialize MFX
+14:23:23.345: [qsv encoder: 'msdk_impl'] Specified object/item/sync point not found. (MFX_ERR_NOT_FOUND)
+14:23:23.345: [qsv encoder: 'simple_video_recording'] qsv failed to load
+14:23:23.345: 	major:          1
+14:23:23.345: 	minor:          0
+14:23:59.831: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:23:59.831: Get on org.freedesktop.portal.Settings returned an invalid reply
+14:24:04.108: Settings changed (outputs)
+14:24:04.108: ------------------------------------------------
+14:24:05.546: ---------------------------------
+14:24:05.547: [x264 encoder: 'advanced_video_stream'] preset: veryfast
+14:24:05.551: [x264 encoder: 'advanced_video_stream'] settings:
+14:24:05.551: 	rate_control: CBR
+14:24:05.551: 	bitrate:      6000
+14:24:05.551: 	buffer size:  6000
+14:24:05.551: 	crf:          23
+14:24:05.551: 	fps_num:      60
+14:24:05.551: 	fps_den:      1
+14:24:05.551: 	width:        1920
+14:24:05.551: 	height:       1080
+14:24:05.551: 	keyint:       250
+14:24:05.551: 
+14:24:05.567: libfdk_aac encoder created
+14:24:05.567: libfdk_aac bitrate: 160, channels: 2
+14:24:05.568: ==== Recording Start ===============================================
+14:24:05.568: [mp4 output: 'adv_file_output'] Writing Hybrid MP4/MOV file '/home/grandmagus/2026-01-01 14-24-05.mp4'...
+14:24:19.530: [mp4 muxer: 'adv_file_output'] Flushing final fragment...
+14:24:19.531: [mp4 muxer: 'adv_file_output'] Number of fragments: 5
+14:24:19.532: [mp4 muxer: 'adv_file_output'] Full moov size: 13 KiB
+14:24:19.532: [mp4 muxer: 'adv_file_output'] Final mdat size: 10140 KiB
+14:24:19.532: Output 'adv_file_output': stopping
+14:24:19.532: Output 'adv_file_output': Total frames output: 816
+14:24:19.532: Output 'adv_file_output': Total drawn frames: 759 (838 attempted)
+14:24:19.532: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 79 (9.4%)
+14:24:19.532: [mp4 output: 'adv_file_output'] Waiting for file writer to finish...
+14:24:19.533: [mp4 output: 'adv_file_output'] File output complete. Finalization took 2 ms.
+14:24:19.533: Video stopped, number of skipped frames due to encoding lag: 52/836 (6.2%)
+14:24:19.533: ==== Recording Stop ================================================
+14:24:19.553: libfdk_aac encoder destroyed
+14:25:02.962: ==== Shutting down ==================================================
+14:25:02.994: pulse-input: Stopped recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+14:25:02.994: pulse-input: Got 10775 packets with 12930000 frames
+14:25:02.994: pulse-input: Stopped recording from 'alsa_input.pci-0000_00_1f.3.analog-stereo'
+14:25:02.994: pulse-input: Got 10773 packets with 12927600 frames
+14:25:03.056: All scene data cleared
+14:25:03.056: ------------------------------------------------
+14:25:03.202: [obs-websocket] [obs_module_unload] Shutting down...
+14:25:03.203: Tried to call obs_frontend_remove_event_callback with no callbacks!
+14:25:03.203: [obs-websocket] [obs_module_unload] Finished shutting down.
+14:25:03.223: [Scripting] Total detached callbacks: 0
+14:25:03.223: Freeing OBS context data
+14:25:03.261: Crash sentinel location '/home/grandmagus/.config/obs-studio/.sentinel' does not exist
+14:25:03.275: == Profiler Results =============================
+14:25:03.275: run_program_init: 613.399 ms
+14:25:03.275:  ┣OBSApp::AppInit: 20.971 ms
+14:25:03.275:  ┃ ┗OBSApp::InitLocale: 1.466 ms
+14:25:03.275:  ┗OBSApp::OBSInit: 558.413 ms
+14:25:03.275:    ┣obs_startup: 0.762 ms
+14:25:03.275:    ┗OBSBasic::OBSInit: 523.57 ms
+14:25:03.275:      ┣OBSBasic::InitBasicConfig: 0.549 ms
+14:25:03.275:      ┣OBSBasic::ResetAudio: 0.209 ms
+14:25:03.275:      ┣OBSBasic::ResetVideo: 205.665 ms
+14:25:03.275:      ┃ ┗obs_init_graphics: 199.793 ms
+14:25:03.275:      ┃   ┗shader compilation: 117.767 ms
+14:25:03.275:      ┣OBSBasic::InitOBSCallbacks: 0.005 ms
+14:25:03.275:      ┣OBSBasic::InitHotkeys: 0.022 ms
+14:25:03.275:      ┣obs_load_all_modules2: 162.654 ms
+14:25:03.275:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+14:25:03.275:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+14:25:03.275:      ┃ ┣obs_init_module(decklink.so): 0.066 ms
+14:25:03.275:      ┃ ┣obs_init_module(frontend-tools.so): 76.484 ms
+14:25:03.275:      ┃ ┣obs_init_module(image-source.so): 0.006 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-alsa.so): 0.001 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-capture.so): 0.362 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-jack.so): 0.001 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-pipewire.so): 13.614 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.003 ms
+14:25:03.275:      ┃ ┣obs_init_module(linux-v4l2.so): 3.895 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-ffmpeg.so): 3.569 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-filters.so): 0.015 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-libfdk.so): 0.001 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-nvenc.so): 0.081 ms
+14:25:03.275:      ┃ ┃ ┗nvenc_check: 0.072 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-outputs.so): 0.003 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-qsv11.so): 1.687 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-transitions.so): 0.005 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-vst.so): 0.001 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-webrtc.so): 0.003 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-websocket.so): 4.539 ms
+14:25:03.275:      ┃ ┣obs_init_module(obs-x264.so): 0.001 ms
+14:25:03.275:      ┃ ┣obs_init_module(rtmp-services.so): 0.132 ms
+14:25:03.275:      ┃ ┗obs_init_module(text-freetype2.so): 0.03 ms
+14:25:03.275:      ┣OBSBasic::InitService: 1.879 ms
+14:25:03.275:      ┣OBSBasic::ResetOutputs: 0.193 ms
+14:25:03.275:      ┣OBSBasic::CreateHotkeys: 0.021 ms
+14:25:03.275:      ┣OBSBasic::InitPrimitives: 0.086 ms
+14:25:03.275:      ┗OBSBasic::Load: 71.963 ms
+14:25:03.275: obs_hotkey_thread(25 ms): min=0.065 ms, median=0.497 ms, max=35.961 ms, 99th percentile=13.735 ms, 99.9702% below 25 ms
+14:25:03.275: audio_thread(Audio): min=0.009 ms, median=0.124 ms, max=23.072 ms, 99th percentile=0.648 ms
+14:25:03.275:  ┗receive_audio: min=0.003 ms, median=0.136 ms, max=22.88 ms, 99th percentile=1.348 ms, 0.0517337 calls per parent call
+14:25:03.275:    ┣buffer_audio: min=0.001 ms, median=0.001 ms, max=0.239 ms, 99th percentile=0.006 ms
+14:25:03.275:    ┗do_encode: min=0.071 ms, median=0.132 ms, max=22.872 ms, 99th percentile=1.343 ms
+14:25:03.275:      ┣encode(Track1): min=0.066 ms, median=0.116 ms, max=3.755 ms, 99th percentile=0.657 ms
+14:25:03.276:      ┗send_packet: min=0.002 ms, median=0.01 ms, max=22.508 ms, 99th percentile=0.187 ms
+14:25:03.276: obs_graphics_thread(33.3333 ms): min=0.099 ms, median=1.495 ms, max=13.235 ms, 99th percentile=2.151 ms, 100% below 33.333 ms
+14:25:03.276:  ┣tick_sources: min=0 ms, median=0.018 ms, max=0.065 ms, 99th percentile=0.049 ms
+14:25:03.276:  ┣output_frame: min=0.072 ms, median=0.28 ms, max=0.939 ms, 99th percentile=0.541 ms
+14:25:03.276:  ┃ ┗gs_context(video->graphics): min=0.072 ms, median=0.279 ms, max=0.939 ms, 99th percentile=0.54 ms
+14:25:03.276:  ┃   ┣render_video: min=0.018 ms, median=0.058 ms, max=0.13 ms, 99th percentile=0.105 ms
+14:25:03.276:  ┃   ┃ ┗render_main_texture: min=0.014 ms, median=0.05 ms, max=0.121 ms, 99th percentile=0.092 ms
+14:25:03.276:  ┃   ┗gs_flush: min=0.046 ms, median=0.188 ms, max=0.896 ms, 99th percentile=0.457 ms
+14:25:03.276:  ┗render_displays: min=0.002 ms, median=1.125 ms, max=13.044 ms, 99th percentile=1.732 ms
+14:25:03.276: obs_graphics_thread(16.6667 ms): min=0.355 ms, median=1.265 ms, max=3.846 ms, 99th percentile=2.134 ms, 100% below 16.667 ms
+14:25:03.276:  ┣tick_sources: min=0.006 ms, median=0.014 ms, max=0.088 ms, 99th percentile=0.035 ms
+14:25:03.276:  ┣output_frame: min=0.065 ms, median=0.212 ms, max=0.524 ms, 99th percentile=0.373 ms
+14:25:03.276:  ┃ ┗gs_context(video->graphics): min=0.065 ms, median=0.211 ms, max=0.524 ms, 99th percentile=0.372 ms
+14:25:03.276:  ┃   ┣render_video: min=0.018 ms, median=0.048 ms, max=0.176 ms, 99th percentile=0.097 ms
+14:25:03.276:  ┃   ┃ ┗render_main_texture: min=0.015 ms, median=0.041 ms, max=0.163 ms, 99th percentile=0.086 ms
+14:25:03.276:  ┃   ┗gs_flush: min=0.042 ms, median=0.142 ms, max=0.42 ms, 99th percentile=0.268 ms
+14:25:03.276:  ┗render_displays: min=0.252 ms, median=0.975 ms, max=3.61 ms, 99th percentile=1.732 ms
+14:25:03.276: OBSBasic::ResetVideo: min=19.757 ms, median=0 ms, max=25.639 ms, 99th percentile=25.639 ms
+14:25:03.276: OBSBasic::ResetOutputs: min=0.154 ms, median=0.393 ms, max=0.582 ms, 99th percentile=0.582 ms
+14:25:03.276: OBSBasicSettings::LoadThemeList: min=0.224 ms, median=0.257 ms, max=0.328 ms, 99th percentile=0.328 ms
+14:25:03.276: obs_graphics_thread(16.6667 ms): min=0.158 ms, median=7.64 ms, max=59.315 ms, 99th percentile=24.404 ms, 92.4019% below 16.667 ms
+14:25:03.276:  ┣tick_sources: min=0.002 ms, median=6.065 ms, max=49.92 ms, 99th percentile=19.623 ms
+14:25:03.276:  ┣output_frame: min=0.071 ms, median=0.308 ms, max=11.267 ms, 99th percentile=1.827 ms
+14:25:03.276:  ┃ ┣gs_context(video->graphics): min=0.071 ms, median=0.29 ms, max=11.1 ms, 99th percentile=0.884 ms
+14:25:03.276:  ┃ ┃ ┣render_video: min=0.019 ms, median=0.132 ms, max=10.781 ms, 99th percentile=0.391 ms
+14:25:03.276:  ┃ ┃ ┃ ┣render_main_texture: min=0.016 ms, median=0.122 ms, max=5.092 ms, 99th percentile=0.354 ms
+14:25:03.276:  ┃ ┃ ┃ ┣render_convert_texture: min=0.022 ms, median=0.034 ms, max=10.27 ms, 99th percentile=0.332 ms, 0.0580764 calls per parent call
+14:25:03.276:  ┃ ┃ ┃ ┗stage_output_texture: min=0.01 ms, median=0.016 ms, max=0.797 ms, 99th percentile=0.092 ms, 0.0580764 calls per parent call
+14:25:03.276:  ┃ ┃ ┣gs_flush: min=0.024 ms, median=0.134 ms, max=3.822 ms, 99th percentile=0.362 ms
+14:25:03.276:  ┃ ┃ ┗download_frame: min=0.001 ms, median=0.072 ms, max=8.306 ms, 99th percentile=4.963 ms, 0.0580764 calls per parent call
+14:25:03.276:  ┃ ┗output_video_data: min=0 ms, median=0.451 ms, max=7.243 ms, 99th percentile=3.991 ms, 0.0579998 calls per parent call
+14:25:03.276:  ┗render_displays: min=0.004 ms, median=1.153 ms, max=35.124 ms, 99th percentile=5.951 ms
+14:25:03.276: video_thread(video): min=1.322 ms, median=2.637 ms, max=146.9 ms, 99th percentile=80.441 ms
+14:25:03.276:  ┗receive_video: min=1.321 ms, median=2.637 ms, max=83.213 ms, 99th percentile=61.3 ms, 1.18054 calls per parent call
+14:25:03.276:    ┗do_encode: min=1.32 ms, median=2.637 ms, max=83.212 ms, 99th percentile=61.3 ms
+14:25:03.276:      ┣encode(advanced_video_stream): min=1.289 ms, median=2.602 ms, max=83.202 ms, 99th percentile=61.283 ms
+14:25:03.276:      ┗send_packet: min=0.002 ms, median=0.012 ms, max=14.945 ms, 99th percentile=0.194 ms
+14:25:03.276: =================================================
+14:25:03.276: == Profiler Time Between Calls ==================
+14:25:03.276: obs_hotkey_thread(25 ms): min=25.135 ms, median=25.634 ms, max=61.096 ms, 32.0687% within ±2% of 25 ms (0% lower, 67.9313% higher)
+14:25:03.276: obs_graphics_thread(33.3333 ms): min=32.901 ms, median=33.333 ms, max=33.683 ms, 100% within ±2% of 33.333 ms (0% lower, 0% higher)
+14:25:03.276: obs_graphics_thread(16.6667 ms): min=16.497 ms, median=16.667 ms, max=16.823 ms, 100% within ±2% of 16.667 ms (0% lower, 0% higher)
+14:25:03.276: obs_graphics_thread(16.6667 ms): min=7.025 ms, median=16.668 ms, max=59.333 ms, 87.0294% within ±2% of 16.667 ms (4.76737% lower, 8.20324% higher)
+14:25:03.276: =================================================
+14:25:03.326: Number of memory leaks: 0

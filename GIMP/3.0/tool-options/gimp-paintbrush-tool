@@ -1,0 +1,22 @@
+# GIMP gimp-paintbrush-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\273\273\273\377" 0))
+(background
+    (color "HSVA float" 16 "\0\0\0\0\0\0\0\0\0\0\200\77\0\0\200\77" 0))
+(brush "2. Hardness 025")
+(dynamics "Pressure Size")
+(pattern "Burlap")
+(gradient "FG to Transparent (Hard Edge)")
+(palette "Color History")
+(brush-size 2)
+(brush-spacing 0.050000000000000003)
+(brush-hardness 0.25)
+(brush-force 0.89399999999999979)
+(dynamics-enabled no)
+(fade-length 93)
+(fade-reverse yes)
+(gradient-reverse yes)
+(gradient-blend-color-space cie-lab)
+
+# end of gimp-paintbrush-tool options

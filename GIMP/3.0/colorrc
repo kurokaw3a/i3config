@@ -1,0 +1,18 @@
+# GIMP colorrc
+# 
+# This file holds a list of recently used colors.
+
+(color-history
+    (color "R'G'B'A u8" 4 "\273\273\273\377" 0)
+    (color "R'G'B'A u8" 4 "\301\301\301\377" 0)
+    (color "R'G'B'A u8" 4 "\47\47\47\377" 0)
+    (color "R'G'B'A u8" 4 "\30\30\30\377" 0)
+    (color "R'G'B'A u8" 4 "\26\26\26\377" 0)
+    (color "R'G'B'A u8" 4 "\0\0\0\377" 0)
+    (color "R'G'B'A u8" 4 "\306\307\307\377" 0)
+    (color "R'G'B'A u8" 4 "\275\276\274\377" 0)
+    (color "R'G'B'A u8" 4 "\271\270\270\377" 0)
+    (color "R'G'B'A u8" 4 "\315\315\313\377" 0)
+    (color "HSVA float" 16 "\0\0\0\0\0\0\0\0\0\0\200\77\0\0\200\77" 0))
+
+# end of colorrc
